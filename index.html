@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aplikasi To-Do List Karyawan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <div id="profile-info">
+                <p><strong>Nama:</strong> Achmad Yusrin Fahmi Arnanda</p>
+                <p><strong>Jabatan:</strong> Manager Pengembangan Aplikasi</p>
+            </div>
+            <div id="time-info">
+                </div>
+        </header>
+
+        <section id="task-input">
+            <h3>📝 Buat Tugas Baru</h3>
+            <textarea id="task-text" placeholder="Tuliskan tugas harian Anda di sini..." rows="3"></textarea>
+            
+            <div class="input-controls">
+                <div class="control-group">
+                    <label for="task-priority">Prioritas:</label>
+                    <select id="task-priority">
+                        <option value="Low">Low</option>
+                        <option value="Medium" selected>Medium</option>
+                        <option value="High">High</option>
+                    </select>
+                </div>
+                <div class="control-group">
+                    <label for="task-due-date">Batas Waktu:</label>
+                    <input type="date" id="task-due-date">
+                </div>
+                <button id="submit-button">Tambah Tugas</button>
+            </div>
+        </section>
+
+        <hr>
+        
+        <section id="overdue-section">
+            <h2>🚨 Tugas Terlambat (Overdue)</h2>
+            <ul id="overdue-list" class="task-list">
+                </ul>
+        </section>
+        
+        <hr>
+
+        <section id="todo-section">
+            <h2>✅ Daftar Tugas (To Do)</h2>
+            <ul id="todo-list" class="task-list">
+                </ul>
+        </section>
+
+        <section id="done-section">
+            <div class="section-header">
+                <h2>🎉 Tugas Selesai (Done)</h2>
+                <button id="delete-all-button" class="btn-danger">Hapus Semua (Done)</button>
+            </div>
+            <ul id="done-list" class="task-list">
+                </ul>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

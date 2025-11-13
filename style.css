@@ -1,0 +1,184 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #e9ecef;
+    margin: 0;
+    padding: 20px 0;
+    color: #333;
+}
+
+.container {
+    max-width: 650px;
+    margin: auto;
+    background-color: #ffffff;
+    padding: 25px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #007bff;
+    margin-bottom: 20px;
+}
+
+h2, h3 {
+    color: #007bff;
+}
+
+/* Input Section */
+#task-text {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-bottom: 10px;
+    box-sizing: border-box;
+}
+
+.input-controls {
+    display: flex;
+    flex-wrap: wrap; /* Untuk mobile */
+    gap: 10px;
+    align-items: flex-end;
+}
+
+.control-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.control-group label {
+    font-size: 0.9em;
+    margin-bottom: 5px;
+    color: #555;
+}
+
+#task-priority, #task-due-date {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+#submit-button {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    flex-grow: 1; /* Mengisi ruang yang tersedia */
+}
+
+/* List Style - To Do, Done, Overdue */
+.task-list {
+    list-style: none;
+    padding: 0;
+}
+
+.task-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px;
+    border: 1px solid #eee;
+    background-color: #f9f9f9;
+    margin-bottom: 8px;
+    border-radius: 6px;
+    transition: background-color 0.3s;
+}
+
+/* Fungsionalitas PLUS: Overdue Styling */
+#overdue-section .task-item {
+    background-color: #fcebeb; /* Latar Belakang Merah Muda */
+    border-left: 5px solid #dc3545; /* Border Merah Menonjol */
+}
+
+.task-item.completed span.task-name {
+    text-decoration: line-through; /* Fungsionalitas 3: Mencoret */
+    color: #888;
+}
+
+.task-info {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    margin-left: 15px;
+}
+
+.task-name {
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+
+.task-meta {
+    font-size: 0.8em;
+    color: #6c757d;
+}
+
+.priority-tag {
+    font-size: 0.75em;
+    padding: 3px 6px;
+    border-radius: 3px;
+    color: white;
+    margin-right: 10px;
+}
+
+.priority-Low { background-color: #28a745; }
+.priority-Medium { background-color: #ffc107; color: #333; }
+.priority-High { background-color: #dc3545; }
+
+/* Kolom Centang */
+.task-item input[type="checkbox"] {
+    min-width: 20px;
+    min-height: 20px;
+    cursor: pointer;
+}
+
+/* Tombol Delete */
+.delete-button {
+    background: none;
+    border: none;
+    color: #dc3545;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1.1em;
+}
+
+/* Bagian Done Header & Delete All */
+#done-section .section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.btn-danger {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* Media Query untuk Mobile Responsiveness */
+@media (max-width: 600px) {
+    .container {
+        padding: 15px;
+    }
+    header {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .input-controls {
+        flex-direction: column;
+    }
+    .control-group {
+        width: 100%;
+    }
+    #submit-button {
+        width: 100%;
+    }
+}
